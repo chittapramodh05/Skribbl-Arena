@@ -421,6 +421,118 @@ input:focus, select:focus, textarea:focus {
   color: var(--text-muted);
 }
 
+/* ---- How to Play Card ---- */
+.how-to-play-card {
+  margin-top: 1.25rem;
+}
+
+.htp-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.htp-header h2 {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0;
+}
+
+.htp-tip {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+  font-size: 0.8rem;
+  font-weight: 800;
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+}
+
+.htp-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.htp-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.8rem;
+}
+
+.htp-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #fff;
+}
+.htp-icon.blue { background: #3b82f6; }
+.htp-icon.purple { background: #8b5cf6; }
+.htp-icon.green { background: #10b981; }
+.htp-icon.amber { background: #f59e0b; }
+
+.htp-step-title {
+  font-weight: 900;
+  font-size: 0.92rem;
+  margin-bottom: 0.2rem;
+}
+
+.htp-step p {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.35;
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
+.htp-rules-bar {
+  margin-top: 0.95rem;
+  padding-top: 0.9rem;
+  border-top: 1px dashed var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.htp-rules-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  font-weight: 900;
+  color: #374151;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.htp-rules-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.htp-rule-pill {
+  background: #f9fafb;
+  border: 1px solid var(--border);
+  color: #374151;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.3rem 0.65rem;
+  border-radius: 999px;
+}
+
 /* ---- Lobby Screen ---- */
 .lobby-container {
   max-width: 1180px;
@@ -1213,6 +1325,10 @@ input:focus, select:focus, textarea:focus {
     grid-template-columns: 1fr;
   }
 
+  .htp-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .game-shell {
     height: auto;
     min-height: 100vh;
@@ -1228,5 +1344,11 @@ input:focus, select:focus, textarea:focus {
 
   .chat-panel {
     height: 320px;
+  }
+}
+
+@media (max-width: 560px) {
+  .htp-steps {
+    grid-template-columns: 1fr;
   }
 }

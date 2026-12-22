@@ -1,5 +1,17 @@
 import React, { useEffect, useState } from 'react';
-import { Globe, Lock, Plus, RefreshCw, Sparkles, Users } from 'lucide-react';
+import {
+  Globe,
+  HelpCircle,
+  Lightbulb,
+  Lock,
+  Pencil,
+  Plus,
+  RefreshCw,
+  ShieldCheck,
+  Sparkles,
+  Trophy,
+  Users,
+} from 'lucide-react';
 import {
   AVATAR_COLORS,
   AVATAR_EMOJIS,
@@ -378,6 +390,69 @@ export function HomeScreen({
           )}
         </section>
       </main>
+
+      <section className="home-card how-to-play-card" aria-label="How to Play">
+        <div className="htp-header">
+          <h2>
+            <HelpCircle size={19} /> How to Play
+          </h2>
+          <span className="htp-tip">Testing solo? Open this link in 2 tabs!</span>
+        </div>
+
+        <div className="htp-steps">
+          <div className="htp-step">
+            <div className="htp-icon blue">
+              <Users size={18} />
+            </div>
+            <div>
+              <div className="htp-step-title">1. Create or Join</div>
+              <p>Start a room with custom rules or join with a code / invite link.</p>
+            </div>
+          </div>
+
+          <div className="htp-step">
+            <div className="htp-icon purple">
+              <Lightbulb size={18} />
+            </div>
+            <div>
+              <div className="htp-step-title">2. Pick a Word</div>
+              <p>One player draws per turn while others see blanks and timed hints.</p>
+            </div>
+          </div>
+
+          <div className="htp-step">
+            <div className="htp-icon green">
+              <Pencil size={18} />
+            </div>
+            <div>
+              <div className="htp-step-title">3. Draw &amp; Guess</div>
+              <p>Type guesses in chat. Faster guesses and earlier order earn more points.</p>
+            </div>
+          </div>
+
+          <div className="htp-step">
+            <div className="htp-icon amber">
+              <Trophy size={18} />
+            </div>
+            <div>
+              <div className="htp-step-title">4. Win the Crown</div>
+              <p>Everyone gets a turn to draw. Highest score after all rounds wins!</p>
+            </div>
+          </div>
+        </div>
+
+        <div className="htp-rules-bar">
+          <div className="htp-rules-label">
+            <ShieldCheck size={15} /> Fair-Play Rules
+          </div>
+          <div className="htp-rules-list">
+            <span className="htp-rule-pill">Draw the picture — no writing letters or numbers</span>
+            <span className="htp-rule-pill">Don&apos;t spoil the word in chat after guessing</span>
+            <span className="htp-rule-pill">Host can kick/ban · players can votekick</span>
+            <span className="htp-rule-pill">Minimum 2 players to start</span>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
