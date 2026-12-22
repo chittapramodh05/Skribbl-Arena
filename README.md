@@ -2,7 +2,7 @@
 
 An end-to-end **skribbl.io clone** built with **React + TypeScript + Vite**, **HTML5 Canvas**, **Node.js + Express**, and **Socket.IO**, architected using clean Object-Oriented Programming (OOP) on the backend.
 
-> **Live Deployment URL:** _Add your live Render/Railway URL here after deploying (e.g., `https://skribbl-arena.onrender.com`)_
+> **Live Deployment URL:** https://skribbl-arena-q3h9.onrender.com
 
 ---
 
